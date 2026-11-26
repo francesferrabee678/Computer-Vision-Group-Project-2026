@@ -32,13 +32,13 @@ In the end, we received **11/10** for the project, as our professor really liked
 
 The final written report can be found here:
 
-[Final Project Report](INSERT_LINK_HERE)
+[Final Project Report](https://github.com/francesferrabee678/Computer-Vision-Group-Project-2026/blob/main/vision_project_2026.pdf)
 
 Our project presentation can be found here:
 
-[Project Presentation](INSERT_LINK_HERE)
+[Project Presentation](https://github.com/francesferrabee678/Computer-Vision-Group-Project-2026/blob/main/Benchmarking_Racial_Bias_in_Face_Obfuscation-DONE.pptx)
 
 And finally, here is my contribution to the project, including the code for the model I worked on:
 
-[My Code](INSERT_LINK_HERE)
+[My Code](https://github.com/francesferrabee678/Computer-Vision-Group-Project-2026/blob/main/computer-vision-project-rfw.ipynb)
 
